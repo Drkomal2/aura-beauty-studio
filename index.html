@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Aura Beauty Studio Jaipur - Professional beauty, hair and bridal services.">
+<title>Aura Beauty Studio | Jaipur</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;color:#29231f;background:#faf7f2}
+header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;background:#faf7f2}
+.logo{font-family:'Playfair Display',serif;font-size:25px;font-weight:600}
+nav a{margin-left:24px;text-decoration:none;color:#40352d;font-size:13px}
+.hero{min-height:570px;padding:100px 8%;display:flex;align-items:center;background:linear-gradient(90deg,rgba(30,23,19,.75),rgba(30,23,19,.1)),url('https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1600') center/cover;color:white}
+.hero-content{max-width:550px}
+.tag{letter-spacing:4px;text-transform:uppercase;font-size:11px;color:#e8c9a9}
+h1{font-family:'Playfair Display',serif;font-size:clamp(44px,7vw,76px);line-height:1.1;margin:20px 0}
+.hero p{line-height:1.8;color:#f2e9e1;max-width:430px}
+.btn{display:inline-block;background:#b78b68;color:white;text-decoration:none;padding:15px 27px;margin-top:28px;font-size:13px;letter-spacing:1px}
+section{padding:85px 8%}
+.section-title{text-align:center;margin-bottom:45px}
+.section-title small{letter-spacing:3px;color:#a47c5d}
+h2{font-family:'Playfair Display',serif;font-size:39px;font-weight:500;margin-top:12px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.about img{width:100%;height:400px;object-fit:cover}
+.about p{line-height:1.9;color:#71675f;margin-top:18px}
+.services{background:#f0e9e0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.service{background:#faf7f2;padding:30px 24px;text-align:center}
+.service img{width:100%;height:190px;object-fit:cover}
+.service h3{font-family:'Playfair Display',serif;font-size:23px;margin:20px 0 10px}
+.service p{font-size:13px;color:#756b63;line-height:1.7}
+.price{margin-top:15px;color:#a47c5d;font-weight:700}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gallery img{width:100%;height:240px;object-fit:cover}
+.contact{background:#302721;color:white;text-align:center}
+.contact p{color:#ded0c3;margin-top:15px;line-height:1.8}
+.contact .btn{background:#b78b68}
+footer{text-align:center;padding:25px;background:#211b17;color:#cfc0b4;font-size:12px}
+@media(max-width:700px){
+header{padding:18px 5%}
+.logo{font-size:20px}
+nav a{margin-left:10px;font-size:11px}
+.hero{min-height:500px;padding:75px 7%}
+section{padding:65px 6%}
+.about{grid-template-columns:1fr;gap:25px}
+.about img{height:280px}
+.grid{grid-template-columns:1fr}
+.gallery{grid-template-columns:repeat(2,1fr)}
+.gallery img{height:170px}
+h2{font-size:32px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Aura Beauty Studio.</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<div class="hero-content">
+<div class="tag">Beauty • Elegance • Confidence</div>
+<h1>Discover Your Natural Beauty.</h1>
+<p>Experience premium beauty treatments, expert styling and personalized care at Aura Beauty Studio, Jaipur.</p>
+<a class="btn" href="#contact">BOOK AN APPOINTMENT</a>
+</div>
+</div>
+
+<section id="about">
+<div class="about">
+<img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=900" alt="Beauty salon styling">
+<div>
+<div class="tag">WELCOME TO AURA</div>
+<h2>Where Beauty Meets Elegance</h2>
+<p>At Aura Beauty Studio, we believe every person deserves to feel confident and beautiful. Our salon offers personalized beauty experiences in a relaxing and welcoming environment.</p>
+<p>From everyday styling to special bridal occasions, our goal is to make every visit memorable.</p>
+<a class="btn" href="#services">EXPLORE SERVICES</a>
+</div>
+</div>
+</section>
+
+<section class="services" id="services">
+<div class="section-title">
+<small>WHAT WE OFFER</small>
+<h2>Our Services</h2>
+</div>
+<div class="grid">
+<div class="service">
+<img src="https://images.unsplash.com/photo-1560869713-da86a9ec7f70?w=700" alt="Hair styling">
+<h3>Hair Styling</h3>
+<p>Haircuts, styling and personalized hair care.</p>
+<div class="price">Starting at ₹499</div>
+</div>
+<div class="service">
+<img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=700" alt="Skin care">
+<h3>Skin Care</h3>
+<p>Facials and relaxing skincare experiences.</p>
+<div class="price">Starting at ₹799</div>
+</div>
+<div class="service">
+<img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=700" alt="Bridal makeup">
+<h3>Bridal Makeup</h3>
+<p>Elegant makeup for your most special moments.</p>
+<div class="price">Starting at ₹4,999</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="section-title">
+<small>OUR WORK</small>
+<h2>Beauty Gallery</h2>
+</div>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=600" alt="Beauty look">
+<img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600" alt="Salon styling">
+<img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=600" alt="Salon interior">
+<img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=600" alt="Beauty products">
+<img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=600" alt="Hair styling">
+<img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=600" alt="Makeup">
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="tag">LET'S CONNECT</div>
+<h2>Ready for Your Beauty Experience?</h2>
+<p>Visit Aura Beauty Studio, Jaipur.<br>Contact us to enquire about appointments and services.</p>
+<a class="btn" href="https://wa.me/919999999999?text=Hello%20Aura%20Beauty%20Studio%2C%20I%20want%20to%20book%20an%20appointment.">CHAT ON WHATSAPP</a>
+<p>Jaipur, Rajasthan, India</p>
+</section>
+
+<footer>
+© 2026 Aura Beauty Studio. Portfolio demonstration.
+</footer>
+
+</body>
+</html>
