@@ -10,6 +10,62 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 
+/* APPOINTMENT BOOKING FORM */
+.booking-form {
+  max-width: 550px;
+  margin: 40px auto 0;
+  padding: 30px;
+  background: #faf7f2;
+  color: #302721;
+  text-align: left;
+}
+
+.booking-form label {
+  display: block;
+  margin: 16px 0 7px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.booking-form input,
+.booking-form select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ded3c7;
+  background: white;
+  font: inherit;
+  border-radius: 3px;
+}
+
+.booking-form button {
+  width: 100%;
+  padding: 16px;
+  margin-top: 24px;
+  border: none;
+  background: #b78b68;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  letter-spacing: 1px;
+}
+
+.booking-form button:hover {
+  background: #916b4e;
+}
+
+.booking-form .form-note {
+  font-size: 12px;
+  color: #71675f;
+  margin-top: 12px;
+  text-align: center;
+}
+
+@media(max-width:600px) {
+  .booking-form {
+    padding: 20px;
+  }
+}
+  
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -141,7 +197,41 @@ h2{font-size:32px}
 <div class="tag">LET'S CONNECT</div>
 <h2>Ready for Your Beauty Experience?</h2>
 <p>Visit Aura Beauty Studio, Jaipur.<br>Contact us to enquire about appointments and services.</p>
-<a class="btn" href="https://wa.me/919999999999?text=Hello%20Aura%20Beauty%20Studio%2C%20I%20want%20to%20book%20an%20appointment.">CHAT ON WHATSAPP</a>
+
+<form class="booking-form" id="bookingForm">
+
+  <h3 style="font-family:'Playfair Display',serif;font-size:27px;text-align:center">
+    Book Your Appointment
+  </h3>
+
+  <label for="customerName">Your Name</label>
+  <input id="customerName" type="text"
+    placeholder="Enter your name" required>
+
+  <label for="customerPhone">Phone Number</label>
+  <input id="customerPhone" type="tel"
+    placeholder="Enter your phone number"
+    pattern="[0-9+() -]{7,20}" required>
+
+  <label for="service">Select Service</label>
+  <select id="service" required>
+    <option value="">Choose a service</option>
+    <option>Hair Styling</option>
+    <option>Skin Care</option>
+    <option>Bridal Makeup</option>
+  </select>
+
+  <label for="appointmentDate">Preferred Date</label>
+  <input id="appointmentDate" type="date" required>
+
+  <button type="submit">SEND BOOKING REQUEST</button>
+
+  <p class="form-note">
+    Your booking details will open in WhatsApp for confirmation.
+  </p>
+
+</form>
+  
 <p>Jaipur, Rajasthan, India</p>
 </section>
 
@@ -149,5 +239,43 @@ h2{font-size:32px}
 © 2026 Aura Beauty Studio. Portfolio demonstration.
 </footer>
 
+<script>
+const bookingForm = document.getElementById("bookingForm");
+
+const appointmentDate = document.getElementById("appointmentDate");
+
+appointmentDate.min = new Date().toLocaleDateString("en-CA");
+
+bookingForm.addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  const name = document.getElementById("customerName").value.trim();
+  const phone = document.getElementById("customerPhone").value.trim();
+  const service = document.getElementById("service").value;
+  const date = appointmentDate.value;
+
+  if (!name || !phone || !service || !date) {
+    alert("Please complete all booking fields.");
+    return;
+  }
+
+  // DEMO NUMBER: Replace with the salon owner's WhatsApp number.
+  const salonNumber = "919999999999";
+
+  const message =
+    "Hello Aura Beauty Studio! I would like to book an appointment.\n\n" +
+    "Name: " + name + "\n" +
+    "Phone: " + phone + "\n" +
+    "Service: " + service + "\n" +
+    "Preferred Date: " + date;
+
+  const whatsappURL =
+    "https://wa.me/" + salonNumber +
+    "?text=" + encodeURIComponent(message);
+
+  window.open(whatsappURL, "_blank");
+});
+</script>
+  
 </body>
 </html>
